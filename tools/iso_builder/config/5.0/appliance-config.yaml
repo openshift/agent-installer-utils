@@ -51,7 +51,7 @@ operators:
           - name: stable-5.0
       - name: numaresources-operator
         channels:
-          - name: stable
+          - name: "5.0"
       - name: loki-operator
         channels:
           - name: stable-6.7
